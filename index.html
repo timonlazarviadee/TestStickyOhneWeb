@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BPMN Modeler ohne Bundler</title>
+  <link rel="stylesheet" href="https://unpkg.com/bpmn-js@18.31.1/dist/assets/diagram-js.css">
+  <link rel="stylesheet" href="https://unpkg.com/bpmn-js@18.31.1/dist/assets/bpmn-font/css/bpmn.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>BPMN Modeler</h1>
+    <p>Diagramm bearbeiten und mit den Schaltflächen horizontal verschieben.</p>
+    <div>
+      <button id="left" type="button">Nach links</button>
+      <button id="right" type="button">Nach rechts</button>
+    </div>
+    <p id="status" role="status">Diagramm wird geladen …</p>
+  </header>
+  <main id="canvas" aria-label="BPMN-Diagramm"></main>
+
+  <script src="https://unpkg.com/bpmn-js@18.31.1/dist/bpmn-modeler.production.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
